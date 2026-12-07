@@ -30,7 +30,7 @@ MAILERS = {
 }
 ```
 
-Django 5.2 and 6.0:
+Django 4.2 – 6.0:
 
 ```python
 EMAIL_BACKEND = "django_mailgun.backends.EmailBackend"
